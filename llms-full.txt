@@ -1,0 +1,50 @@
+# Geotechnical Engineering1 — Invercargill
+
+> Geotechnical engineering services in Invercargill, New Zealand.
+
+## Services
+- [Anchors](https://invercargill.geotechnical-engineering1.co/anchors/)
+- [Atterberg Limits](https://invercargill.geotechnical-engineering1.co/atterberg-limits/)
+- [Cbr Road](https://invercargill.geotechnical-engineering1.co/cbr-road/)
+- [Cpt Test](https://invercargill.geotechnical-engineering1.co/cpt-test/)
+- [Deep Excavations](https://invercargill.geotechnical-engineering1.co/deep-excavations/)
+- [Excavation Monitoring](https://invercargill.geotechnical-engineering1.co/excavation-monitoring/)
+- [Excavations](https://invercargill.geotechnical-engineering1.co/excavations/)
+- [Flexible Pavement](https://invercargill.geotechnical-engineering1.co/flexible-pavement/)
+- [Footings](https://invercargill.geotechnical-engineering1.co/footings/)
+- [Foundations](https://invercargill.geotechnical-engineering1.co/foundations/)
+- [Geophysics](https://invercargill.geotechnical-engineering1.co/geophysics/)
+- [Grain Size](https://invercargill.geotechnical-engineering1.co/grain-size/)
+- [Ground Improvement](https://invercargill.geotechnical-engineering1.co/ground-improvement/)
+- [Grouting](https://invercargill.geotechnical-engineering1.co/grouting/)
+- [In Situ Permeability](https://invercargill.geotechnical-engineering1.co/in-situ-permeability/)
+- [Investigation](https://invercargill.geotechnical-engineering1.co/investigation/)
+- [Lab In Situ](https://invercargill.geotechnical-engineering1.co/lab-in-situ/)
+- [Laboratory](https://invercargill.geotechnical-engineering1.co/laboratory/)
+- [Liquefaction](https://invercargill.geotechnical-engineering1.co/liquefaction/)
+- [Masw](https://invercargill.geotechnical-engineering1.co/masw/)
+- [Mat Foundations](https://invercargill.geotechnical-engineering1.co/mat-foundations/)
+- [Plate Load Test](https://invercargill.geotechnical-engineering1.co/plate-load-test/)
+- [Resistivity](https://invercargill.geotechnical-engineering1.co/resistivity/)
+- [Retaining Walls](https://invercargill.geotechnical-engineering1.co/retaining-walls/)
+- [Road Geotechnics](https://invercargill.geotechnical-engineering1.co/road-geotechnics/)
+- [Sand Cone Density](https://invercargill.geotechnical-engineering1.co/sand-cone-density/)
+- [Seismic](https://invercargill.geotechnical-engineering1.co/seismic/)
+- [Seismic Isolation](https://invercargill.geotechnical-engineering1.co/seismic-isolation/)
+- [Seismic Microzonation](https://invercargill.geotechnical-engineering1.co/seismic-microzonation/)
+- [Seismic Refraction](https://invercargill.geotechnical-engineering1.co/seismic-refraction/)
+- [Slope Stability](https://invercargill.geotechnical-engineering1.co/slope-stability/)
+- [Slopes](https://invercargill.geotechnical-engineering1.co/slopes/)
+- [Soft Ground Tunnels](https://invercargill.geotechnical-engineering1.co/soft-ground-tunnels/)
+- [Spt Drilling](https://invercargill.geotechnical-engineering1.co/spt-drilling/)
+- [Stone Columns](https://invercargill.geotechnical-engineering1.co/stone-columns/)
+- [Test Pits](https://invercargill.geotechnical-engineering1.co/test-pits/)
+- [Triaxial](https://invercargill.geotechnical-engineering1.co/triaxial/)
+- [Vibrocompaction](https://invercargill.geotechnical-engineering1.co/vibrocompaction/)
+
+## Contact
+- Website: https://invercargill.geotechnical-engineering1.co/
+
+## About
+This site provides geotechnical engineering services in Invercargill, New Zealand.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
